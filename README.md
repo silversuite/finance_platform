@@ -75,3 +75,4 @@ pnpm dev
 bun dev
 
 ```
+npx drizzle-kit push
